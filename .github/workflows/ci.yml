@@ -23,8 +23,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # Oldest supported pair (mix.exs floor) and current.
-          - otp: "26"
+          # Oldest pair still receiving security patches (Elixir 1.17 on OTP 27) and current.
+          - otp: "27"
             elixir: "1.17"
             lint: false
           - otp: "29"
